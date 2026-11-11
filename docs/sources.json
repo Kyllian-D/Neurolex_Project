@@ -1,0 +1,212 @@
+[
+  {
+    "id": "histoire_cinema",
+    "fichier": "Histoire_du_cinéma.pdf",
+    "format": "pdf",
+    "titre": "Histoire du cinéma",
+    "source": "https://fr.wikipedia.org/wiki/Histoire_du_cin%C3%A9ma",
+    "origine": "Wikipédia",
+    "date_collecte": "2026-11-11",
+    "langue": "fr"
+  },
+  {
+    "id": "cinema_muet",
+    "fichier": "Cinéma_muet.pdf",
+    "format": "pdf",
+    "titre": "Cinéma muet",
+    "source": "https://fr.wikipedia.org/wiki/Cin%C3%A9ma_muet",
+    "origine": "Wikipédia",
+    "date_collecte": "2026-11-11",
+    "langue": "fr"
+  },
+  {
+    "id": "cinema_sonore",
+    "fichier": "Cinéma_sonore.pdf",
+    "format": "pdf",
+    "titre": "Cinéma sonore",
+    "source": "https://fr.wikipedia.org/wiki/Cin%C3%A9ma_sonore",
+    "origine": "Wikipédia",
+    "date_collecte": "2026-11-11",
+    "langue": "fr"
+  },
+  {
+    "id": "cinema_expressionniste",
+    "fichier": "Cinéma_expressionniste.pdf",
+    "format": "pdf",
+    "titre": "Cinéma expressionniste",
+    "source": "https://fr.wikipedia.org/wiki/Cin%C3%A9ma_expressionniste",
+    "origine": "Wikipédia",
+    "date_collecte": "2026-11-11",
+    "langue": "fr"
+  },
+  {
+    "id": "nouvel_hollywood",
+    "fichier": "Nouvel_Hollywood.pdf",
+    "format": "pdf",
+    "titre": "Nouvel Hollywood",
+    "source": "https://fr.wikipedia.org/wiki/Nouvel_Hollywood",
+    "origine": "Wikipédia",
+    "date_collecte": "2026-11-11",
+    "langue": "fr"
+  },
+  {
+    "id": "nouvelle_vague",
+    "fichier": "Nouvelle_Vague.pdf",
+    "format": "pdf",
+    "titre": "Nouvelle Vague",
+    "source": "https://fr.wikipedia.org/wiki/Nouvelle_Vague",
+    "origine": "Wikipédia",
+    "date_collecte": "2026-11-11",
+    "langue": "fr"
+  },
+  {
+    "id": "article_melies",
+    "fichier": "1895_0769-0959_1996_num_20_1_1180.pdf",
+    "format": "pdf",
+    "titre": "Impressions et réflexions sur l'œuvre de Méliès (Raphaël Bassan, 1895 revue d'histoire du cinéma, n°20, 1996)",
+    "source": "https://www.persee.fr/doc/1895_0769-0959_1996_num_20_1_1180",
+    "origine": "Persée",
+    "date_collecte": "2026-11-11",
+    "langue": "fr"
+  },
+  {
+    "id": "article_nouvelle_vague",
+    "fichier": "comin_1189-3788_1994_num_15_2_1694.pdf",
+    "format": "pdf",
+    "titre": "Recherches récentes à propos de la Nouvelle Vague française (Yves Laberge, Communication vol. 15 n°2, 1994)",
+    "source": "https://www.persee.fr/doc/comin_1189-3788_1994_num_15_2_1694",
+    "origine": "Persée",
+    "date_collecte": "2026-11-11",
+    "langue": "fr"
+  },
+  {
+    "id": "lumiere",
+    "fichier": "Auguste et Louis Lumière — Wikipédia.html",
+    "format": "html",
+    "titre": "Auguste et Louis Lumière",
+    "source": "https://fr.wikipedia.org/wiki/Auguste_et_Louis_Lumi%C3%A8re",
+    "origine": "Wikipédia",
+    "date_collecte": "2026-11-11",
+    "langue": "fr"
+  },
+  {
+    "id": "chanteur_de_jazz",
+    "fichier": "Le Chanteur de jazz — Wikipédia.html",
+    "format": "html",
+    "titre": "Le Chanteur de jazz",
+    "source": "https://fr.wikipedia.org/wiki/Le_Chanteur_de_jazz",
+    "origine": "Wikipédia",
+    "date_collecte": "2026-11-11",
+    "langue": "fr"
+  },
+  {
+    "id": "citizen_kane",
+    "fichier": "Citizen Kane — Wikipédia.html",
+    "format": "html",
+    "titre": "Citizen Kane",
+    "source": "https://fr.wikipedia.org/wiki/Citizen_Kane",
+    "origine": "Wikipédia",
+    "date_collecte": "2026-11-11",
+    "langue": "fr"
+  },
+  {
+    "id": "truffaut",
+    "fichier": "François Truffaut — Wikipédia.html",
+    "format": "html",
+    "titre": "François Truffaut",
+    "source": "https://fr.wikipedia.org/wiki/Fran%C3%A7ois_Truffaut",
+    "origine": "Wikipédia",
+    "date_collecte": "2026-11-11",
+    "langue": "fr"
+  },
+  {
+    "id": "godard",
+    "fichier": "Jean-Luc Godard — Wikipédia.html",
+    "format": "html",
+    "titre": "Jean-Luc Godard",
+    "source": "https://fr.wikipedia.org/wiki/Jean-Luc_Godard",
+    "origine": "Wikipédia",
+    "date_collecte": "2026-11-11",
+    "langue": "fr"
+  },
+  {
+    "id": "cinematographe",
+    "fichier": "cinematographe.txt",
+    "format": "txt",
+    "titre": "Caméra Cinématographe",
+    "source": "https://fr.wikipedia.org/wiki/Cam%C3%A9ra_Cin%C3%A9matographe",
+    "origine": "Wikipédia (extrait via API)",
+    "date_collecte": "2026-11-11",
+    "langue": "fr"
+  },
+  {
+    "id": "festival_cannes",
+    "fichier": "festival_cannes.txt",
+    "format": "txt",
+    "titre": "Festival de Cannes",
+    "source": "https://fr.wikipedia.org/wiki/Festival_de_Cannes",
+    "origine": "Wikipédia (extrait via API)",
+    "date_collecte": "2026-11-11",
+    "langue": "fr"
+  },
+  {
+    "id": "oscars",
+    "fichier": "oscars.txt",
+    "format": "txt",
+    "titre": "Oscars du cinéma",
+    "source": "https://fr.wikipedia.org/wiki/Oscars_du_cin%C3%A9ma",
+    "origine": "Wikipédia (extrait via API)",
+    "date_collecte": "2026-11-11",
+    "langue": "fr"
+  },
+  {
+    "id": "cinematheque_francaise",
+    "fichier": "cinematheque_francaise.txt",
+    "format": "txt",
+    "titre": "Cinémathèque française",
+    "source": "https://fr.wikipedia.org/wiki/Cin%C3%A9math%C3%A8que_fran%C3%A7aise",
+    "origine": "Wikipédia (extrait via API)",
+    "date_collecte": "2026-11-11",
+    "langue": "fr"
+  },
+  {
+    "id": "metropolis",
+    "fichier": "metropolis.docx",
+    "format": "docx",
+    "titre": "Metropolis (film, 1927)",
+    "source": "https://fr.wikipedia.org/wiki/Metropolis_(film,_1927)",
+    "origine": "Wikipédia (extrait via API)",
+    "date_collecte": "2026-11-11",
+    "langue": "fr"
+  },
+  {
+    "id": "quatre_cents_coups",
+    "fichier": "quatre_cents_coups.docx",
+    "format": "docx",
+    "titre": "Les Quatre Cents Coups",
+    "source": "https://fr.wikipedia.org/wiki/Les_Quatre_Cents_Coups",
+    "origine": "Wikipédia (extrait via API)",
+    "date_collecte": "2026-11-11",
+    "langue": "fr"
+  },
+  {
+    "id": "a_bout_de_souffle",
+    "fichier": "a_bout_de_souffle.docx",
+    "format": "docx",
+    "titre": "À bout de souffle",
+    "source": "https://fr.wikipedia.org/wiki/%C3%80_bout_de_souffle",
+    "origine": "Wikipédia (extrait via API)",
+    "date_collecte": "2026-11-11",
+    "langue": "fr"
+  },
+  {
+    "id": "neorealisme",
+    "fichier": "neorealisme.docx",
+    "format": "docx",
+    "titre": "Néoréalisme (cinéma)",
+    "source": "https://fr.wikipedia.org/wiki/N%C3%A9or%C3%A9alisme_(cin%C3%A9ma)",
+    "origine": "Wikipédia (extrait via API)",
+    "date_collecte": "2026-11-11",
+    "langue": "fr"
+  }
+]

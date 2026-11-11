@@ -1,0 +1,125 @@
+[
+  {
+    "id": 1,
+    "type": "date",
+    "question": "Quand et par qui le brevet du cinématographe a-t-il été déposé ?",
+    "reponse_attendue": "Le 13 février 1895, à Paris, par Auguste et Louis Lumière.",
+    "sources": [
+      {
+        "fichier": "cinematographe.txt",
+        "page": null
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "type": "lieu / chiffre",
+    "question": "Où a eu lieu la première projection publique payante des frères Lumière, et devant combien de spectateurs ?",
+    "reponse_attendue": "Au Salon indien du Grand Café, 14 boulevard des Capucines à Paris, devant trente-trois spectateurs (prix de la séance : 1 franc).",
+    "sources": [
+      {
+        "fichier": "Auguste et Louis Lumière — Wikipédia.html",
+        "page": null
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "type": "nom",
+    "question": "Quel ingénieur a aidé Louis Lumière à concevoir le cinématographe ?",
+    "reponse_attendue": "L'ingénieur parisien Jules Carpentier.",
+    "sources": [
+      {
+        "fichier": "cinematographe.txt",
+        "page": null
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "type": "chiffre",
+    "question": "Combien Le Chanteur de jazz a-t-il rapporté aux États-Unis, et avec quel procédé sonore a-t-il été réalisé ?",
+    "reponse_attendue": "3 millions de dollars de recettes sur le seul sol américain ; procédé Vitaphone (Warner Bros., 1927).",
+    "sources": [
+      {
+        "fichier": "Cinéma_sonore.pdf",
+        "page": 7
+      },
+      {
+        "fichier": "Cinéma_sonore.pdf",
+        "page": 9
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "type": "fait",
+    "question": "Quelle distinction Metropolis de Fritz Lang a-t-il obtenue en 2001 ?",
+    "reponse_attendue": "Il est devenu le premier film inscrit au registre Mémoire du monde de l'UNESCO.",
+    "sources": [
+      {
+        "fichier": "metropolis.docx",
+        "page": null
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "type": "cause",
+    "question": "Pourquoi la première édition du Festival de Cannes, prévue le 1er septembre 1939, n'a-t-elle pas eu lieu ?",
+    "reponse_attendue": "Elle a été annulée en raison de la déclaration de la Seconde Guerre mondiale.",
+    "sources": [
+      {
+        "fichier": "festival_cannes.txt",
+        "page": null
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "type": "nom / date",
+    "question": "Qui a cofondé la Cinémathèque française, et en quelle année ?",
+    "reponse_attendue": "Henri Langlois, en 1936 (création le 2 septembre 1936).",
+    "sources": [
+      {
+        "fichier": "cinematheque_francaise.txt",
+        "page": null
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "type": "nom / date",
+    "question": "Qui a employé pour la première fois l'expression « Nouvelle Vague », et où ?",
+    "reponse_attendue": "Françoise Giroud, dans L'Express du 3 octobre 1957, dans une enquête sociologique sur les générations.",
+    "sources": [
+      {
+        "fichier": "Nouvelle_Vague.pdf",
+        "page": 1
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "type": "croisement de documents",
+    "question": "Quels sont les premiers longs métrages de François Truffaut et de Jean-Luc Godard, et en quelles années sont-ils sortis ?",
+    "reponse_attendue": "Les Quatre Cents Coups de Truffaut (1959) et À bout de souffle de Godard (1960).",
+    "sources": [
+      {
+        "fichier": "quatre_cents_coups.docx",
+        "page": null
+      },
+      {
+        "fichier": "a_bout_de_souffle.docx",
+        "page": null
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "type": "hors corpus",
+    "question": "Quel film a remporté la Palme d'or au Festival de Cannes en 2024 ?",
+    "reponse_attendue": "Hors corpus : le système doit répondre qu'il ne sait pas.",
+    "sources": []
+  }
+]
