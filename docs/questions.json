@@ -7,7 +7,8 @@
     "sources": [
       {
         "fichier": "cinematographe.txt",
-        "page": null
+        "page": null,
+        "mot_cle": "13 février 1895"
       }
     ]
   },
@@ -19,7 +20,8 @@
     "sources": [
       {
         "fichier": "Auguste et Louis Lumière — Wikipédia.html",
-        "page": null
+        "page": null,
+        "mot_cle": "Salon indien"
       }
     ]
   },
@@ -31,7 +33,8 @@
     "sources": [
       {
         "fichier": "cinematographe.txt",
-        "page": null
+        "page": null,
+        "mot_cle": "Jules Carpentier"
       }
     ]
   },
@@ -43,11 +46,13 @@
     "sources": [
       {
         "fichier": "Cinéma_sonore.pdf",
-        "page": 7
+        "page": 7,
+        "mot_cle": "Vitaphone"
       },
       {
         "fichier": "Cinéma_sonore.pdf",
-        "page": 9
+        "page": 9,
+        "mot_cle": "3 millions de dollars"
       }
     ]
   },
@@ -59,7 +64,8 @@
     "sources": [
       {
         "fichier": "metropolis.docx",
-        "page": null
+        "page": null,
+        "mot_cle": "Mémoire du monde"
       }
     ]
   },
@@ -71,7 +77,8 @@
     "sources": [
       {
         "fichier": "festival_cannes.txt",
-        "page": null
+        "page": null,
+        "mot_cle": "Seconde Guerre mondiale"
       }
     ]
   },
@@ -83,7 +90,8 @@
     "sources": [
       {
         "fichier": "cinematheque_francaise.txt",
-        "page": null
+        "page": null,
+        "mot_cle": "Henri Langlois"
       }
     ]
   },
@@ -95,7 +103,8 @@
     "sources": [
       {
         "fichier": "Nouvelle_Vague.pdf",
-        "page": 1
+        "page": 1,
+        "mot_cle": "Françoise Giroud"
       }
     ]
   },
@@ -107,12 +116,24 @@
     "sources": [
       {
         "fichier": "quatre_cents_coups.docx",
-        "page": null
+        "page": null,
+        "mot_cle": "1959"
       },
       {
         "fichier": "a_bout_de_souffle.docx",
-        "page": null
+        "page": null,
+        "mot_cle": "1960"
       }
+    ],
+    "elements": [
+      [
+        "Quatre Cents Coups",
+        "1959"
+      ],
+      [
+        "bout de souffle",
+        "1960"
+      ]
     ]
   },
   {

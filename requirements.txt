@@ -1,0 +1,23 @@
+pdfplumber
+trafilatura
+beautifulsoup4
+python-docx
+ftfy
+
+# Étape 3
+numpy
+sentence-transformers
+
+# Étapes 4 et 5
+qdrant-client
+fastapi
+uvicorn
+requests
+
+# Étapes 6 et 7
+streamlit
+plotly
+pandas
+
+# Étape 8
+pytest

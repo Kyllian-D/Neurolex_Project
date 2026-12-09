@@ -1,0 +1,14 @@
+# Thème « vieux cinéma » : salle obscure, sépia et or
+[theme]
+base = "dark"
+primaryColor = "#C9A227"
+backgroundColor = "#14110D"
+secondaryBackgroundColor = "#221C15"
+textColor = "#E8DCC0"
+font = "serif"
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"

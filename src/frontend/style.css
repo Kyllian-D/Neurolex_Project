@@ -1,0 +1,101 @@
+/* NeuroLex RAG — esthétique « vieux cinéma » (années 1920 : cinéma muet, Art déco) */
+
+@import url('https://fonts.googleapis.com/css2?family=Limelight&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Special+Elite&display=swap');
+
+:root {
+  --or: #C9A227;
+  --or-pale: #E3C66B;
+  --sepia: #E8DCC0;
+  --noir: #0B0907;
+  --salle: #14110D;
+  --bordeaux: #7A1F1F;
+}
+
+/* Typographie générale */
+html, body, [class*="css"], .stMarkdown, p, li, label {
+  font-family: 'Cormorant Garamond', Georgia, 'Times New Roman', serif !important;
+  font-size: 1.08rem;
+}
+h1, h2, h3 { font-family: 'Limelight', Georgia, serif !important; color: var(--or) !important; letter-spacing: .04em; }
+
+/* Vignettage de la pellicule */
+[data-testid="stAppViewContainer"]::before {
+  content: ""; position: fixed; inset: 0; pointer-events: none; z-index: 0;
+  background: radial-gradient(ellipse at center, transparent 55%, rgba(0,0,0,.65) 100%);
+}
+
+/* Bande de film (perforations) */
+.pellicule {
+  height: 18px; margin: .4rem 0 .8rem 0; background-color: var(--noir);
+  background-image: repeating-linear-gradient(90deg, transparent 0 10px, var(--sepia) 10px 22px, transparent 22px 34px);
+  background-size: 34px 8px; background-repeat: repeat-x; background-position: 0 5px;
+  border-top: 1px solid #2a231a; border-bottom: 1px solid #2a231a; opacity: .55;
+}
+
+/* Fronton : titre façon enseigne de cinéma */
+.fronton { text-align: center; padding: .6rem 0 .2rem 0; }
+.fronton .titre {
+  font-family: 'Limelight', Georgia, serif; font-size: 3.4rem; color: var(--or);
+  letter-spacing: .18em; text-shadow: 0 0 18px rgba(201,162,39,.35), 0 2px 0 #000;
+}
+.fronton .sous-titre {
+  font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 1.25rem; color: var(--sepia); opacity: .85;
+}
+
+/* Onglets (sélecteurs compatibles avec plusieurs versions de Streamlit) */
+[role="tablist"] { justify-content: center !important; gap: 3.5rem !important; border-bottom: 1px solid #3a2f22; }
+[role="tab"] { padding: .6rem .2rem !important; }
+[role="tab"] p {
+  font-family: 'Limelight', Georgia, serif !important; font-size: 1.15rem !important;
+  letter-spacing: .16em; text-transform: uppercase; color: var(--sepia) !important;
+}
+[role="tab"][aria-selected="true"] p { color: var(--or) !important; }
+
+/* Messages : la réponse est un carton d'intertitre de film muet */
+[data-testid="stChatMessage"] { background: transparent; }
+.intertitre {
+  border: 3px double var(--or); outline: 1px solid rgba(201,162,39,.35); outline-offset: 5px;
+  background: var(--noir); padding: 1.2rem 1.6rem; margin: .3rem 0 .8rem 0;
+  font-family: 'Cormorant Garamond', serif; font-size: 1.3rem; line-height: 1.5; color: var(--sepia);
+  text-align: center; box-shadow: 0 6px 24px rgba(0,0,0,.6);
+}
+.question {
+  font-family: 'Special Elite', 'Courier New', monospace; font-size: 1.05rem; color: var(--or-pale);
+}
+.mention { font-family: 'Special Elite', 'Courier New', monospace; font-size: .85rem; opacity: .7; }
+
+/* Sources */
+[data-testid="stExpander"] { border: 1px solid #3a2f22 !important; background: rgba(34,28,21,.6); }
+[data-testid="stExpander"] summary p { font-family: 'Special Elite', 'Courier New', monospace !important; font-size: .92rem !important; }
+
+/* Chiffres clés façon tickets de cinéma */
+[data-testid="stMetric"] {
+  background: #221C15; border: 2px dashed var(--or); border-radius: 6px;
+  padding: .8rem 1rem; text-align: center; position: relative;
+}
+[data-testid="stMetricLabel"] p {
+  font-family: 'Special Elite', 'Courier New', monospace !important; text-transform: uppercase;
+  letter-spacing: .12em; font-size: .8rem !important; color: var(--sepia) !important;
+}
+[data-testid="stMetricValue"] { font-family: 'Limelight', Georgia, serif !important; color: var(--or) !important; }
+
+/* Barre latérale : la cabine de projection */
+[data-testid="stSidebar"] { background: linear-gradient(180deg, #1b1611 0%, #0f0c09 100%); border-right: 1px solid #3a2f22; }
+.cabine { font-family: 'Limelight', Georgia, serif; color: var(--or); font-size: 1.4rem; letter-spacing: .12em; text-align: center; }
+
+/* Champ de saisie */
+[data-testid="stChatInput"] textarea { font-family: 'Special Elite', 'Courier New', monospace !important; }
+
+/* Légendes */
+.legende { text-align: center; font-style: italic; opacity: .75; }
+
+/* Voyant d'état de l'API */
+.statut { border: 1px solid; padding: .7rem .9rem; text-align: center; margin: .6rem 0;
+  font-family: 'Limelight', Georgia, serif; letter-spacing: .12em; text-transform: uppercase; font-size: .95rem; }
+.statut span { font-family: 'Special Elite', 'Courier New', monospace; text-transform: none; letter-spacing: 0; font-size: .82rem; opacity: .85; }
+.statut.ok { color: var(--or); border-color: var(--or); background: rgba(201,162,39,.08); box-shadow: 0 0 12px rgba(201,162,39,.15); }
+.statut.ko { color: #D46A6A; border-color: var(--bordeaux); background: rgba(122,31,31,.18); }
+
+/* On masque la barre d'outils Streamlit (bouton Deploy) */
+[data-testid="stToolbar"], .stDeployButton, [data-testid="stDecoration"] { display: none !important; }
+[data-testid="stHeader"] { background: transparent; }

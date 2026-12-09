@@ -1,2 +1,6 @@
 .venv/
 __pycache__/
+*.pyc
+data/embeddings/
+data/qdrant/
+.pytest_cache/
