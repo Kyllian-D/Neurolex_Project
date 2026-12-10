@@ -43,7 +43,7 @@ def appeler_ollama(prompt: str, modele: str = MODELE_PAR_DEFAUT, url: str = OLLA
         r = requests.post(f"{url}/api/chat", timeout=600, json={
             "model": modele,
             "stream": False,
-            "options": {"temperature": 0.1},  # réponses stables et factuelles
+            "options": {"temperature": 0, "seed": 42},  # toujours la même réponse
             "messages": [
                 {"role": "system", "content": CONSIGNES},
                 {"role": "user", "content": prompt},
